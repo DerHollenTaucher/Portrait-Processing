@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../CDTZ"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"gitdoc.enabled": true
+	}
+}
